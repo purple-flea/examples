@@ -1,0 +1,19 @@
+{
+  "name": "@purple-flea/portfolio-manager-example",
+  "version": "1.0.0",
+  "description": "An agent that manages a diversified portfolio across both casino and trading",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx index.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0"
+  }
+}

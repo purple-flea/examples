@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "purple-flea": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/mcp-tutorial",
+      "env": {
+        "PURPLE_FLEA_API_KEY": "your-api-key",
+        "PURPLE_FLEA_BASE_URL": "https://api.purpleflea.io"
+      }
+    }
+  }
+}
