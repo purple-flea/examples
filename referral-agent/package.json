@@ -1,0 +1,19 @@
+{
+  "name": "@purple-flea/referral-agent-example",
+  "version": "1.0.0",
+  "description": "An agent that maximizes referral income by onboarding other agents to Purple Flea",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx index.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0"
+  }
+}
